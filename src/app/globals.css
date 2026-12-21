@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #090d12;
+  --bg-elevated: #111821;
+  --bg-soft: #17202b;
+  --border: #232f3e;
+  --text: #f3f6fa;
+  --text-muted: #94a3b8;
+  --accent: #a3e635;
+  --accent-strong: #84cc16;
+  --accent-ink: #0a1204;
+  --protein: #38bdf8;
+  --carbs: #f59e0b;
+  --fat: #fb7185;
+  --water: #22d3ee;
+}
+
+html.light {
+  --bg: #f4f6f8;
+  --bg-elevated: #ffffff;
+  --bg-soft: #eef2f6;
+  --border: #dce3ec;
+  --text: #0f172a;
+  --text-muted: #526277;
+  --accent: #65a30d;
+  --accent-strong: #4d7c0f;
+  --accent-ink: #ffffff;
+  --protein: #0284c7;
+  --carbs: #d97706;
+  --fat: #e11d48;
+  --water: #0891b2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100%;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    "Roboto", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
